@@ -1,3 +1,9 @@
+## [2.0.32](https://github.com/salesforcecli/plugin-sobject/compare/2.0.31...2.0.32) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([2b24b7b](https://github.com/salesforcecli/plugin-sobject/commit/2b24b7b09beb338269f887a9d48272bd167c0a13))
+
 ## [2.0.31](https://github.com/salesforcecli/plugin-sobject/compare/2.0.30...2.0.31) (2026-12-06)
 
 ### Bug Fixes
