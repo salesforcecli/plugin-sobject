@@ -1,3 +1,9 @@
+## [2.0.34](https://github.com/salesforcecli/plugin-sobject/compare/2.0.33...2.0.34) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.15 to 5.1.17 ([a09937f](https://github.com/salesforcecli/plugin-sobject/commit/a09937f585de3a2586206f077915a410863c0bd5))
+
 ## [2.0.33](https://github.com/salesforcecli/plugin-sobject/compare/2.0.32...2.0.33) (2026-12-07)
 
 ### Bug Fixes
