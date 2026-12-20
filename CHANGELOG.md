@@ -1,3 +1,9 @@
+## [2.0.36](https://github.com/salesforcecli/plugin-sobject/compare/2.0.35...2.0.36) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/sf-plugins-core from 13.0.9 to 13.0.15 ([05fa3cb](https://github.com/salesforcecli/plugin-sobject/commit/05fa3cb2b356f4fc119fdfad68190e1f5f9e71c0))
+
 ## [2.0.35](https://github.com/salesforcecli/plugin-sobject/compare/2.0.34...2.0.35) (2026-12-16)
 
 ### Bug Fixes
