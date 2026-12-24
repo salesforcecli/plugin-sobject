@@ -1,3 +1,9 @@
+## [2.0.37](https://github.com/salesforcecli/plugin-sobject/compare/2.0.36...2.0.37) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([8d8880e](https://github.com/salesforcecli/plugin-sobject/commit/8d8880e11b60a9d3ce54d78fa31bb6322787b7ba))
+
 ## [2.0.36](https://github.com/salesforcecli/plugin-sobject/compare/2.0.35...2.0.36) (2026-12-20)
 
 ### Bug Fixes
