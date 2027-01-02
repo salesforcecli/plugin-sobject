@@ -1,3 +1,9 @@
+## [2.0.40](https://github.com/salesforcecli/plugin-sobject/compare/2.0.39...2.0.40) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([23ae062](https://github.com/salesforcecli/plugin-sobject/commit/23ae0624aee403076bee0ee87a5dc014291b0196))
+
 ## [2.0.39](https://github.com/salesforcecli/plugin-sobject/compare/2.0.38...2.0.39) (2027-01-02)
 
 ### Bug Fixes
