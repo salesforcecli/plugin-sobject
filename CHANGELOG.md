@@ -1,3 +1,9 @@
+## [2.0.39](https://github.com/salesforcecli/plugin-sobject/compare/2.0.38...2.0.39) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.16.1 ([b02d97f](https://github.com/salesforcecli/plugin-sobject/commit/b02d97f95b9c068946e24c68258a78dfc7eae095))
+
 ## [2.0.38](https://github.com/salesforcecli/plugin-sobject/compare/2.0.37...2.0.38) (2027-01-02)
 
 ### Bug Fixes
