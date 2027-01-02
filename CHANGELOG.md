@@ -1,3 +1,9 @@
+## [2.0.38](https://github.com/salesforcecli/plugin-sobject/compare/2.0.37...2.0.38) (2027-01-02)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.9 to 1.1.15 ([724ccf9](https://github.com/salesforcecli/plugin-sobject/commit/724ccf91397cdd56d8766605c1f3ab9e132d9b31))
+
 ## [2.0.37](https://github.com/salesforcecli/plugin-sobject/compare/2.0.36...2.0.37) (2026-12-24)
 
 ### Bug Fixes
